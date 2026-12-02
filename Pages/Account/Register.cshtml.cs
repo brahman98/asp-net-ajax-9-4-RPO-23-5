@@ -17,6 +17,7 @@ public class RegisterModel : PageModel
         _userManager = userManager;
         _signInManager = signInManager;
     }
+    
     [BindProperty]
     public RegisterInput Input { get; set; } = new();
     public class RegisterInput

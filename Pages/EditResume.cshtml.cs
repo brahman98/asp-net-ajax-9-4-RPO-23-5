@@ -41,7 +41,7 @@ public class EditResumeModel : PageModel
             BirthDate = student.BirthDate,
             Technologies = student.Technologies.ToArray()
         };
-        TechnologiesText = string.Join("", student.Technologies);
+        TechnologiesText = string.Join(" ", student.Technologies);
         return Page();
     }
     public async Task<IActionResult> OnPostAsync()
