@@ -1,0 +1,44 @@
+@page
+@model aspnetWebApp.Pages.ProfileModel
+
+@{
+    ViewData["Title"] = "Мой профиль";
+}
+
+@* страница в процессе, нужно добавить форму *@
+
+<section class="profile-container">
+    <h1>Мой профиль</h1>
+    <p>Информация о вашем аккаунте</p>
+    <div class="profile-card">
+        <div class="profile-avatar">
+
+        </div>
+        <h2>@Model.Account.UserName</h2>
+        <div class="profile-info">
+            <div class="profile-info-item">
+                <span>Email</span>
+                <strong>@Model.Account.Email</strong>
+            </div>
+            <div class="profile-info-item">
+                <span>Телефон</span>
+                <strong>
+                    @(string.IsNullOrEmpty(Model.Account.PhoneNumber)
+                    ? "Не указан" : Model.Account.PhoneNumber)
+                </strong>
+            </div>
+            <div class="profile-info-item">
+                <span>Количество резюме</span>
+                <strong>@Model.ResumeCount</strong>
+            </div>
+        </div>
+        <div class="profile-actions">
+            <a asp-page="/MyResumes">Мои резюме</a>
+            <a asp-page="/CreateResume">Создать резюме</a>
+        </div>
+    </div>
+</section>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

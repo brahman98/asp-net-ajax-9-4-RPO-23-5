@@ -2,7 +2,6 @@ using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 using aspnetWebApp.Data;
 using aspnetWebApp.Models;
-using aspnetWebApp.Pages;
 
 var builder = WebApplication.CreateBuilder(args);
 
